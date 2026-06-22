@@ -1,6 +1,6 @@
 DROP DATABASE IF EXISTS universe;
 CREATE DATABASE universe;
-
+ 
 \c universe
 
 CREATE TABLE galaxy (
